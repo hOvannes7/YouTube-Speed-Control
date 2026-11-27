@@ -1,0 +1,89 @@
+{
+  "extName": {
+    "message": "YouTube Speed Control"
+  },
+  "extDescription": {
+    "message": "Control video playback speed right inside the YouTube player."
+  },
+  "actionTitle": {
+    "message": "YouTube Speed Control"
+  },
+  "popupTitle": {
+    "message": "Video speed"
+  },
+  "heading": {
+    "message": "Video speed"
+  },
+  "currentSpeedCaption": {
+    "message": "CURRENT SPEED"
+  },
+  "currentSpeedSection": {
+    "message": "Current playback speed"
+  },
+  "decreaseAria": {
+    "message": "Decrease speed"
+  },
+  "increaseAria": {
+    "message": "Increase speed"
+  },
+  "layoutSection": {
+    "message": "Extension button placement"
+  },
+  "layoutLabel": {
+    "message": "BUTTON PLACEMENT"
+  },
+  "layoutGroup": {
+    "message": "Choose button placement"
+  },
+  "layoutControls": {
+    "message": "In the player bar"
+  },
+  "layoutCorner": {
+    "message": "In the top-right corner"
+  },
+  "hotkeys": {
+    "message": "Hotkeys:"
+  },
+  "hotkeyFaster": {
+    "message": "faster"
+  },
+  "hotkeySlower": {
+    "message": "slower"
+  },
+  "hotkeyReset": {
+    "message": "reset"
+  },
+  "playerGroup": {
+    "message": "Playback speed controls"
+  },
+  "playerDecrease": {
+    "message": "Decrease speed by 0.25×"
+  },
+  "playerIncrease": {
+    "message": "Increase speed by 0.25×"
+  },
+  "speedTitle": {
+    "message": "Current speed: $SPEED$. Click to reset to 1×",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "1.50×"
+      }
+    }
+  },
+  "speedAria": {
+    "message": "Current speed $SPEED$. Reset to 1×",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "1.50×"
+      }
+    }
+  },
+  "languageLabel": {
+    "message": "Language"
+  },
+  "languageAuto": {
+    "message": "Auto"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "extName": {
+    "message": "Ускорение видео на YouTube"
+  },
+  "extDescription": {
+    "message": "Управление скоростью воспроизведения прямо в плеере YouTube."
+  },
+  "actionTitle": {
+    "message": "Скорость видео на YouTube"
+  },
+  "popupTitle": {
+    "message": "Скорость видео"
+  },
+  "heading": {
+    "message": "Скорость видео"
+  },
+  "currentSpeedCaption": {
+    "message": "ТЕКУЩАЯ СКОРОСТЬ"
+  },
+  "currentSpeedSection": {
+    "message": "Текущая скорость воспроизведения"
+  },
+  "decreaseAria": {
+    "message": "Уменьшить скорость"
+  },
+  "increaseAria": {
+    "message": "Увеличить скорость"
+  },
+  "layoutSection": {
+    "message": "Расположение кнопок расширения"
+  },
+  "layoutLabel": {
+    "message": "РАСПОЛОЖЕНИЕ КНОПОК"
+  },
+  "layoutGroup": {
+    "message": "Выбрать расположение кнопок"
+  },
+  "layoutControls": {
+    "message": "В панели плеера"
+  },
+  "layoutCorner": {
+    "message": "В правом углу"
+  },
+  "hotkeys": {
+    "message": "Клавиши:"
+  },
+  "hotkeyFaster": {
+    "message": "быстрее"
+  },
+  "hotkeySlower": {
+    "message": "медленнее"
+  },
+  "hotkeyReset": {
+    "message": "сброс"
+  },
+  "playerGroup": {
+    "message": "Управление скоростью воспроизведения"
+  },
+  "playerDecrease": {
+    "message": "Уменьшить скорость на 0,25×"
+  },
+  "playerIncrease": {
+    "message": "Увеличить скорость на 0,25×"
+  },
+  "speedTitle": {
+    "message": "Текущая скорость: $SPEED$. Нажми, чтобы сбросить на 1×",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "1.50×"
+      }
+    }
+  },
+  "speedAria": {
+    "message": "Текущая скорость $SPEED$. Сбросить на 1×",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "1.50×"
+      }
+    }
+  },
+  "languageLabel": {
+    "message": "Язык"
+  },
+  "languageAuto": {
+    "message": "Авто"
+  }
+}

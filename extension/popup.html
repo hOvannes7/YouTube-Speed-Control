@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="popupTitle">Video speed</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header class="header">
+      <div class="brand-mark" aria-hidden="true">▶</div>
+      <div>
+        <div class="eyebrow">YOUTUBE</div>
+        <h1 data-i18n="heading">Video speed</h1>
+      </div>
+      <select class="language-select" id="language" data-i18n-aria="languageLabel">
+        <option value="auto" data-i18n="languageAuto">Auto</option>
+        <option value="en">English</option>
+        <option value="ru">Русский</option>
+        <option value="zh_CN">简体中文</option>
+        <option value="zh_TW">繁體中文</option>
+      </select>
+    </header>
+
+    <section class="speed-section" data-i18n-aria="currentSpeedSection">
+      <button class="step-button" id="decrease" type="button" data-i18n-aria="decreaseAria">−</button>
+      <div class="current-speed">
+        <div class="speed-value" id="speedValue">1.00×</div>
+        <div class="speed-caption" id="speedCaption" data-i18n="currentSpeedCaption">CURRENT SPEED</div>
+      </div>
+      <button class="step-button" id="increase" type="button" data-i18n-aria="increaseAria">+</button>
+    </section>
+
+    <section class="layout-section" data-i18n-aria="layoutSection">
+      <div class="layout-label" data-i18n="layoutLabel">BUTTON PLACEMENT</div>
+      <div class="layout-options" role="group" data-i18n-aria="layoutGroup">
+        <button class="layout-option" type="button" data-layout="controls" aria-pressed="true">
+          <span class="layout-icon controls-icon" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span data-i18n="layoutControls">In the player bar</span>
+        </button>
+        <button class="layout-option" type="button" data-layout="corner" aria-pressed="false">
+          <span class="layout-icon corner-icon" aria-hidden="true">
+            <span></span>
+          </span>
+          <span data-i18n="layoutCorner">In the top-right corner</span>
+        </button>
+      </div>
+    </section>
+
+    <footer><span data-i18n="hotkeys">Hotkeys:</span> <kbd>+</kbd> <span data-i18n="hotkeyFaster">faster</span> · <kbd>−</kbd> <span data-i18n="hotkeySlower">slower</span> · <kbd>*</kbd> <span data-i18n="hotkeyReset">reset</span></footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

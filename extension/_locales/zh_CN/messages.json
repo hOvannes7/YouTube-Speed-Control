@@ -1,0 +1,89 @@
+{
+  "extName": {
+    "message": "YouTube 视频倍速控制"
+  },
+  "extDescription": {
+    "message": "直接在 YouTube 播放器中控制视频播放速度。"
+  },
+  "actionTitle": {
+    "message": "YouTube 视频倍速"
+  },
+  "popupTitle": {
+    "message": "视频倍速"
+  },
+  "heading": {
+    "message": "视频倍速"
+  },
+  "currentSpeedCaption": {
+    "message": "当前速度"
+  },
+  "currentSpeedSection": {
+    "message": "当前播放速度"
+  },
+  "decreaseAria": {
+    "message": "降低速度"
+  },
+  "increaseAria": {
+    "message": "提高速度"
+  },
+  "layoutSection": {
+    "message": "扩展按钮位置"
+  },
+  "layoutLabel": {
+    "message": "按钮位置"
+  },
+  "layoutGroup": {
+    "message": "选择按钮位置"
+  },
+  "layoutControls": {
+    "message": "播放器控制栏"
+  },
+  "layoutCorner": {
+    "message": "右上角"
+  },
+  "hotkeys": {
+    "message": "快捷键："
+  },
+  "hotkeyFaster": {
+    "message": "加速"
+  },
+  "hotkeySlower": {
+    "message": "减速"
+  },
+  "hotkeyReset": {
+    "message": "重置"
+  },
+  "playerGroup": {
+    "message": "播放速度控制"
+  },
+  "playerDecrease": {
+    "message": "速度降低 0.25×"
+  },
+  "playerIncrease": {
+    "message": "速度提高 0.25×"
+  },
+  "speedTitle": {
+    "message": "当前速度：$SPEED$。点击重置为 1×",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "1.50×"
+      }
+    }
+  },
+  "speedAria": {
+    "message": "当前速度 $SPEED$。重置为 1×",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "1.50×"
+      }
+    }
+  },
+  "languageLabel": {
+    "message": "语言"
+  },
+  "languageAuto": {
+    "message": "自动"
+  }
+}

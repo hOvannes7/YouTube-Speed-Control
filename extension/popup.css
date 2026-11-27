@@ -1,0 +1,205 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  background: #111318;
+  color: #f3f4f6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  width: 292px;
+  margin: 0;
+  background: #111318;
+}
+
+.popup { padding: 18px; }
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 20px;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #292f3a;
+  color: #f4f6fa;
+  font-size: 15px;
+  padding-left: 2px;
+}
+
+.eyebrow {
+  margin-bottom: 2px;
+  color: #8d98a9;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+
+h1 {
+  margin: 0;
+  color: #f7f8fa;
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -.025em;
+}
+
+.speed-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 88px;
+  padding: 12px 13px;
+  border: 1px solid #2a303b;
+  border-radius: 13px;
+  background: #191e27;
+}
+
+.step-button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #353d4a;
+  border-radius: 10px;
+  background: #242b36;
+  color: #fff;
+  font-size: 23px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background .12s ease, border-color .12s ease;
+}
+
+.step-button:hover { background: #303a49; border-color: #53647b; }
+.step-button:disabled { opacity: .35; cursor: default; }
+
+.current-speed { min-width: 122px; text-align: center; }
+.speed-value {
+  color: #fff;
+  font-size: 27px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.04em;
+}
+.speed-caption {
+  margin-top: 3px;
+  color: #8994a5;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.layout-section { margin-top: 18px; }
+.layout-label {
+  margin-bottom: 9px;
+  color: #8994a5;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+
+.layout-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.layout-option {
+  display: flex;
+  min-height: 66px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 5px 8px;
+  border: 1px solid #303743;
+  border-radius: 10px;
+  background: #1b2029;
+  color: #bfc7d3;
+  font: 600 10px/1.2 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  cursor: pointer;
+  transition: background .12s ease, border-color .12s ease, color .12s ease;
+}
+
+.layout-option:hover { background: #28313e; border-color: #53647b; color: #fff; }
+.layout-option.active { border-color: #6c9bd4; background: #24364c; color: #d7e8ff; }
+
+.layout-icon {
+  position: relative;
+  display: flex;
+  width: 37px;
+  height: 23px;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  border: 1px solid #748196;
+  border-radius: 5px;
+  background: #151a22;
+}
+
+.layout-icon span {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #9ba8ba;
+}
+
+.controls-icon span:nth-child(2) { width: 10px; height: 10px; border: 1px solid #d5deea; background: #53647b; }
+.corner-icon::before {
+  position: absolute;
+  right: 3px;
+  top: 3px;
+  width: 13px;
+  height: 8px;
+  border: 1px solid #9dbce2;
+  border-radius: 4px;
+  background: #536f91;
+  content: "";
+}
+.corner-icon span { position: absolute; left: 5px; bottom: 4px; width: 11px; height: 2px; border-radius: 2px; }
+
+footer {
+  margin-top: 13px;
+  padding-top: 11px;
+  border-top: 1px solid #262c36;
+  color: #7e8999;
+  font-size: 9px;
+  text-align: center;
+}
+
+kbd {
+  padding: 2px 4px;
+  border: 1px solid #3b424d;
+  border-radius: 4px;
+  background: #202630;
+  color: #d8dee8;
+  font: 600 9px/1.2 Arial, sans-serif;
+}
+
+.language-select {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  width: 70px;
+  margin-left: auto;
+  padding: 6px 18px 6px 8px;
+  border: 1px solid #2a303b;
+  border-radius: 8px;
+  background: #1a1e27 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%238d98a9' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 6px center;
+  color: #c9d1dc;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.language-select:hover { border-color: #3b4454; }
+.language-select:focus-visible { outline: 2px solid #5b9dff; outline-offset: 1px; }
+.language-select option { background: #1a1e27; color: #f3f4f6; }
+.header > div:not(.brand-mark) { min-width: 0; }
